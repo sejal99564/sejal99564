@@ -3,7 +3,7 @@
 <h3 align="center">Computer Science Engineering Student | Software Developer | DSA Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Building+things+that+solve+real+problems;C%2B%2B+%7C+Python+%7C+MERN+Stack;Currently+preparing+for+SDE+placements;Game+Dev+%7C+ML+%7C+Full+Stack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Building+things+that+solve+real+problems;C%2B%2B+%7C+Python+%7C+MERN+Stack;Currently+preparing+for+SDE+placements;DSA+%7C+ML+%7C+Full+Stack" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Pre-final year **CSE student** at Chandigarh University (Batch 2023–2027)
+- 🎓 Final year **CSE student** at Chandigarh University (Batch 2023–2027)
 - 💼 Virtual Intern at **Infosys Springboard**; completed **Summer Training under the Intel Digital Readiness Program**, facilitated by Chandigarh University
 - 🤖 Currently exploring **agentic AI systems** — building projects centered around autonomous, tool-using AI workflows
 - 🎯 Currently prepping hard for SDE roles at product companies — DSA, system design, and building things that hold up in interviews
@@ -61,7 +61,7 @@
 **🎮 [NOVA STRIKE](https://github.com/sejal99564)**
 A 20-level 2D space shooter built in C++/SFML from the ground up — finite state machine, particle systems, parallax starfield rendering, and persistent high-score tracking. ~1,800 lines across 12 files.
 
-`C++` `SFML` `Game Dev`
+`C++` `SFML`
 
 </td>
 <td width="50%">
@@ -80,12 +80,11 @@ Secure file management system with REST APIs and role-based access control (RBAC
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sejal99564&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sejal99564&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sejal99564&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sejal99564&theme=tokyonight&hide_border=true" />
+  <img src="https://ghchart.rshah.org/6C63FF/sejal99564" alt="Sejal's GitHub contribution graph" />
 </p>
 
 ---
